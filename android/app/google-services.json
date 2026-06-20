@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "920495446484",
+    "project_id": "spacenews-d732e",
+    "storage_bucket": "spacenews-d732e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:920495446484:android:df2f4dc743ae852f229e41",
+        "android_client_info": {
+          "package_name": "com.example.space_news_core"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDry4Gw293ixYPBnU3ilNhXZ0wV26xWcug"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
